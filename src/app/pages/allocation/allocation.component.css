@@ -1,0 +1,44 @@
+.page {
+  margin-left: 250px;
+  padding: 30px;
+  background: #f7f8fc;
+  min-height: 100vh;
+}
+
+.form-card {
+  background: white;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 5px 16px rgba(0,0,0,0.06);
+  margin-top: 20px;
+  max-width: 900px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.form-grid input,
+.form-grid select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+button {
+  margin-top: 24px;
+  padding: 12px 20px;
+  background: #171c8f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.success {
+  margin-top: 14px;
+  color: green;
+  font-weight: 600;
+}

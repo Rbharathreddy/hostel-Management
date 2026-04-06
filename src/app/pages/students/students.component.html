@@ -1,0 +1,38 @@
+<app-sidebar></app-sidebar>
+<app-header [title]="'Students'"></app-header>
+
+<div class="page">
+  <div class="table-box">
+    <h3>Student List</h3>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Mobile</th>
+          <th>Floor</th>
+          <th>Room</th>
+          <th>Sharing</th>
+          <th>Bed</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let student of students">
+          <td>{{ student.name }}</td>
+          <td>{{ student.mobile }}</td>
+          <td>{{ student.floor }}</td>
+          <td>{{ student.roomNumber }}</td>
+          <td>{{ student.sharingType }}</td>
+          <td>{{ student.bedNumber }}</td>
+          <td>{{ student.status }}</td>
+          <td>
+            <button class="delete-btn" (click)="deleteStudent(student.id)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

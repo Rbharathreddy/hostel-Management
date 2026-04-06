@@ -1,0 +1,29 @@
+<app-sidebar></app-sidebar>
+
+<div class="page">
+  <h1>Room Management</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Floor</th>
+        <th>Room No</th>
+        <th>Sharing Type</th>
+        <th>Capacity</th>
+        <th>Occupied</th>
+        <th>Available Beds</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let room of rooms">
+        <td>{{ room.floor }}</td>
+        <td>{{ room.roomNumber }}</td>
+        <td>{{ room.sharingType }} Sharing</td>
+        <td>{{ room.capacity }}</td>
+        <td>{{ room.occupied }}</td>
+        <td>{{ room.capacity - room.occupied }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

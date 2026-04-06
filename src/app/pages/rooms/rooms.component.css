@@ -1,0 +1,26 @@
+.page {
+  margin-left: 250px;
+  padding: 30px;
+  background: #f7f8fc;
+  min-height: 100vh;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  margin-top: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+th {
+  background: #171c8f;
+  color: white;
+}

@@ -1,0 +1,43 @@
+<app-sidebar></app-sidebar>
+
+<div class="page">
+  <h1>Student Room Allocation</h1>
+
+  <div class="form-card">
+    <div class="form-grid">
+      <input type="text" [(ngModel)]="student.name" placeholder="Student Name" />
+      <input type="text" [(ngModel)]="student.mobile" placeholder="Mobile Number" />
+
+      <select [(ngModel)]="student.gender">
+        <option value="">Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+      </select>
+
+      <input type="date" [(ngModel)]="student.joiningDate" />
+
+      <select [(ngModel)]="student.floor" (change)="onSelectionChange()">
+        <option [value]="1">Floor 1</option>
+        <option [value]="2">Floor 2</option>
+        <option [value]="3">Floor 3</option>
+      </select>
+
+      <select [(ngModel)]="student.sharingType" (change)="onSelectionChange()">
+        <option [value]="2">2 Sharing</option>
+        <option [value]="3">3 Sharing</option>
+        <option [value]="4">4 Sharing</option>
+      </select>
+
+      <select [(ngModel)]="student.roomNumber">
+        <option value="">Select Room</option>
+        <option *ngFor="let room of availableRooms" [value]="room.roomNumber">
+          Room {{ room.roomNumber }} ({{ room.capacity - room.occupied }} beds available)
+        </option>
+      </select>
+    </div>
+
+    <button (click)="allocateStudent()">Allocate Student</button>
+
+    <p class="success" *ngIf="successMessage">{{ successMessage }}</p>
+  </div>
+</div>

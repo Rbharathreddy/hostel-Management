@@ -1,0 +1,33 @@
+.page {
+  margin-left: 220px;
+  padding: 30px;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  padding: 25px;
+  border-radius: 12px;
+  color: white;
+  text-align: center;
+}
+
+.card h3 {
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.blue { background: #42a5f5; }
+.green { background: #66bb6a; }
+.orange { background: #ffa726; }
+.red { background: #ef5350; }

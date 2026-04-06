@@ -1,0 +1,26 @@
+<app-sidebar></app-sidebar>
+<app-header [title]="'Dashboard'"></app-header>
+
+<div class="page">
+  <div class="cards">
+    <div class="card blue">
+      <h3>Total Students</h3>
+      <p>{{ totalStudents }}</p>
+    </div>
+
+    <div class="card green">
+      <h3>Total Rooms</h3>
+      <p>{{ totalRooms }}</p>
+    </div>
+
+    <div class="card orange">
+      <h3>Available Rooms</h3>
+      <p>{{ availableRooms }}</p>
+    </div>
+
+    <div class="card red">
+      <h3>Occupied Rooms</h3>
+      <p>{{ occupiedRooms }}</p>
+    </div>
+  </div>
+</div>
